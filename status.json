@@ -1,27 +1,28 @@
 {
-  "started_at": "2026-12-10T02:01:26+00:00",
-  "finished_at": "2026-12-10T02:01:44+00:00",
-  "duration_seconds": 18.2,
+  "started_at": "2026-12-10T02:16:36+00:00",
+  "finished_at": "2026-12-10T02:16:52+00:00",
+  "duration_seconds": 16.3,
   "dispatch_interval_seconds": 900,
   "items": {
-    "fetched": 15,
-    "fresh": 2,
-    "relevant": 0,
-    "unseen": 0,
-    "unique": 0
+    "fetched": 23,
+    "fresh": 10,
+    "relevant": 2,
+    "unseen": 1,
+    "unique": 1,
+    "posted": 1
   },
-  "posted": 0,
-  "delivered": null,
-  "last_posted_at": "2026-12-10T00:31:45+00:00",
+  "posted": 1,
+  "delivered": true,
+  "last_posted_at": "2026-12-10T02:16:52+00:00",
   "sources": {
     "bloomberg": {
       "status": "ok",
-      "fetched": 0,
-      "in_window": 78
+      "fetched": 1,
+      "in_window": 70
     },
     "reuters": {
       "status": "ok",
-      "fetched": 1,
+      "fetched": 0,
       "in_window": 100
     },
     "thenational": {
@@ -45,7 +46,7 @@
     },
     "arabnews": {
       "status": "ok",
-      "fetched": 1,
+      "fetched": 0,
       "in_window": 100
     },
     "wsj": {
@@ -56,7 +57,7 @@
     "nyt": {
       "status": "ok",
       "fetched": 0,
-      "in_window": 10
+      "in_window": 8
     },
     "wam": {
       "status": "ok",
@@ -86,21 +87,21 @@
     "argaam": {
       "status": "ok",
       "fetched": 0,
-      "in_window": 58
+      "in_window": 56
     },
     "spa": {
       "status": "ok",
       "fetched": 0,
-      "in_window": 26
+      "in_window": 27
     },
     "khaleejtimes": {
       "status": "ok",
-      "fetched": 0,
+      "fetched": 3,
       "in_window": 100
     },
     "gulfnews": {
       "status": "ok",
-      "fetched": 0,
+      "fetched": 3,
       "in_window": 100
     },
     "intelligenceonline": {
@@ -139,8 +140,9 @@
       "in_window": 100
     },
     "q_hormuz": {
-      "status": "error",
-      "detail": "HTTPError: HTTP 429 from https://news.google.com/rss/search?q=(\"Strait%20of%20Hormuz\"%20OR%20\"war%20risk%20insurance\"%20OR%20\"Gulf%20shipping\"%20OR%20\"Red%20Sea%20shipping\")%20-site:circuit.news%20-\"live%20stream\"%20-livestream%20-streaming%20-\"watch%20live\"%20-\"free%20stream\"%20-soccer%20-\"match%20"
+      "status": "ok",
+      "fetched": 0,
+      "in_window": 100
     },
     "tradewinds": {
       "status": "ok",
@@ -150,22 +152,22 @@
     "lloydslist": {
       "status": "ok",
       "fetched": 0,
-      "in_window": 15
+      "in_window": 14
     },
     "argus": {
       "status": "ok",
       "fetched": 0,
-      "in_window": 26
+      "in_window": 25
     },
     "energyintel": {
       "status": "ok",
       "fetched": 0,
-      "in_window": 32
+      "in_window": 34
     },
     "upstream": {
       "status": "ok",
       "fetched": 0,
-      "in_window": 6
+      "in_window": 7
     },
     "gcaptain": {
       "status": "ok",
@@ -180,7 +182,7 @@
     "tradearabia": {
       "status": "ok",
       "fetched": 0,
-      "in_window": 48
+      "in_window": 49
     },
     "saudigazette": {
       "status": "ok",
@@ -245,7 +247,7 @@
     "arabianbusiness_people": {
       "status": "ok",
       "fetched": 0,
-      "in_window": 13
+      "in_window": 12
     },
     "gulfbusiness_people": {
       "status": "ok",
@@ -264,7 +266,7 @@
     },
     "national_culture": {
       "status": "ok",
-      "fetched": 0,
+      "fetched": 3,
       "in_window": 74
     },
     "q_culture": {
@@ -279,59 +281,59 @@
     }
   },
   "consecutive_empty": {
-    "bloomberg": 1,
-    "reuters": 0,
-    "thenational": 11,
-    "agbi": 5598,
-    "ft": 20,
-    "zawya": 34,
-    "arabnews": 0,
-    "wsj": 5,
-    "nyt": 5,
-    "wam": 15,
-    "arabianbusiness": 73,
-    "forbesme": 16,
-    "meed": 50,
-    "semafor": 5,
-    "argaam": 25,
-    "spa": 9,
-    "khaleejtimes": 28,
-    "gulfnews": 2,
-    "intelligenceonline": 10221,
-    "peninsula": 20,
-    "q_sovereign_funds": 6,
-    "q_energy_champions": 34,
-    "q_ports_logistics": 3,
-    "q_giga_projects": 32,
-    "q_gulf_tech": 9,
-    "q_hormuz": 20,
-    "tradewinds": 1,
-    "lloydslist": 15,
-    "argus": 7,
-    "energyintel": 3,
-    "upstream": 62,
-    "gcaptain": 25,
-    "marineinsight": 53,
-    "tradearabia": 950,
-    "saudigazette": 8,
-    "q_listings": 533,
-    "q_small_funds": 638,
-    "gulftimes": 20,
-    "moroccoworld": 7,
-    "ahram": 5,
+    "bloomberg": 0,
+    "reuters": 1,
+    "thenational": 12,
+    "agbi": 5599,
+    "ft": 21,
+    "zawya": 35,
+    "arabnews": 1,
+    "wsj": 6,
+    "nyt": 6,
+    "wam": 16,
+    "arabianbusiness": 74,
+    "forbesme": 17,
+    "meed": 51,
+    "semafor": 6,
+    "argaam": 26,
+    "spa": 10,
+    "khaleejtimes": 0,
+    "gulfnews": 0,
+    "intelligenceonline": 10222,
+    "peninsula": 21,
+    "q_sovereign_funds": 7,
+    "q_energy_champions": 35,
+    "q_ports_logistics": 4,
+    "q_giga_projects": 33,
+    "q_gulf_tech": 10,
+    "q_hormuz": 21,
+    "tradewinds": 2,
+    "lloydslist": 16,
+    "argus": 8,
+    "energyintel": 4,
+    "upstream": 63,
+    "gcaptain": 26,
+    "marineinsight": 54,
+    "tradearabia": 951,
+    "saudigazette": 9,
+    "q_listings": 534,
+    "q_small_funds": 639,
+    "gulftimes": 21,
+    "moroccoworld": 8,
+    "ahram": 6,
     "adgm": 0,
-    "difc": 1232,
+    "difc": 1233,
     "dfsa": 0,
-    "admediaoffice": 6435,
-    "dubaimediaoffice": 1312,
-    "zawya_people": 39,
-    "arabianbusiness_people": 5,
-    "gulfbusiness_people": 19,
-    "q_bankers": 6797,
-    "q_royals": 191,
-    "national_culture": 4,
-    "q_culture": 521,
-    "calcalist": 27
+    "admediaoffice": 6436,
+    "dubaimediaoffice": 1313,
+    "zawya_people": 40,
+    "arabianbusiness_people": 6,
+    "gulfbusiness_people": 20,
+    "q_bankers": 6798,
+    "q_royals": 192,
+    "national_culture": 0,
+    "q_culture": 522,
+    "calcalist": 28
   },
   "consecutive_parse_fail": {
     "bloomberg": 0,
@@ -397,6 +399,7 @@
     "q_bankers",
     "q_culture",
     "q_listings",
+    "q_royals",
     "q_small_funds",
     "tradearabia"
   ],
