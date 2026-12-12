@@ -1,28 +1,27 @@
 {
-  "started_at": "2026-12-12T15:16:23+00:00",
-  "finished_at": "2026-12-12T15:16:39+00:00",
-  "duration_seconds": 16.5,
+  "started_at": "2026-12-12T15:31:23+00:00",
+  "finished_at": "2026-12-12T15:31:43+00:00",
+  "duration_seconds": 19.6,
   "dispatch_interval_seconds": 900,
   "items": {
-    "fetched": 23,
-    "fresh": 9,
+    "fetched": 30,
+    "fresh": 16,
     "relevant": 2,
-    "unseen": 2,
-    "unique": 2,
-    "posted": 2
+    "unseen": 0,
+    "unique": 0
   },
-  "posted": 2,
-  "delivered": true,
+  "posted": 0,
+  "delivered": null,
   "last_posted_at": "2026-12-12T15:16:39+00:00",
   "sources": {
     "bloomberg": {
       "status": "ok",
       "fetched": 0,
-      "in_window": 42
+      "in_window": 41
     },
     "reuters": {
       "status": "ok",
-      "fetched": 1,
+      "fetched": 2,
       "in_window": 59
     },
     "thenational": {
@@ -42,7 +41,7 @@
     "zawya": {
       "status": "ok",
       "fetched": 0,
-      "in_window": 17
+      "in_window": 16
     },
     "arabnews": {
       "status": "ok",
@@ -57,21 +56,21 @@
     "nyt": {
       "status": "ok",
       "fetched": 0,
-      "in_window": 8
+      "in_window": 7
     },
     "wam": {
       "status": "ok",
-      "fetched": 1,
+      "fetched": 2,
       "in_window": 77
     },
     "arabianbusiness": {
       "status": "ok",
       "fetched": 0,
-      "in_window": 6
+      "in_window": 5
     },
     "forbesme": {
       "status": "ok",
-      "fetched": 0,
+      "fetched": 1,
       "in_window": 500
     },
     "meed": {
@@ -91,8 +90,8 @@
     },
     "spa": {
       "status": "ok",
-      "fetched": 0,
-      "in_window": 23
+      "fetched": 1,
+      "in_window": 21
     },
     "khaleejtimes": {
       "status": "ok",
@@ -102,7 +101,7 @@
     "gulfnews": {
       "status": "ok",
       "fetched": 1,
-      "in_window": 80
+      "in_window": 81
     },
     "intelligenceonline": {
       "status": "ok",
@@ -111,12 +110,12 @@
     },
     "peninsula": {
       "status": "ok",
-      "fetched": 1,
-      "in_window": 47
+      "fetched": 2,
+      "in_window": 46
     },
     "q_sovereign_funds": {
       "status": "ok",
-      "fetched": 1,
+      "fetched": 2,
       "in_window": 100
     },
     "q_energy_champions": {
@@ -126,7 +125,7 @@
     },
     "q_ports_logistics": {
       "status": "ok",
-      "fetched": 0,
+      "fetched": 1,
       "in_window": 100
     },
     "q_giga_projects": {
@@ -152,12 +151,11 @@
     "lloydslist": {
       "status": "ok",
       "fetched": 0,
-      "in_window": 7
+      "in_window": 6
     },
     "argus": {
-      "status": "ok",
-      "fetched": 0,
-      "in_window": 16
+      "status": "error",
+      "detail": "HTTPError: HTTP 429 from https://news.google.com/rss/search?q=site:argusmedia.com%20when:1d&hl=en-US&gl=US&ceid=US:en"
     },
     "energyintel": {
       "status": "ok",
@@ -182,11 +180,11 @@
     "tradearabia": {
       "status": "ok",
       "fetched": 0,
-      "in_window": 3
+      "in_window": 4
     },
     "saudigazette": {
       "status": "ok",
-      "fetched": 1,
+      "fetched": 0,
       "in_window": 50
     },
     "q_listings": {
@@ -202,17 +200,17 @@
     "gulftimes": {
       "status": "ok",
       "fetched": 0,
-      "in_window": 31
+      "in_window": 29
     },
     "moroccoworld": {
       "status": "ok",
       "fetched": 0,
-      "in_window": 41
+      "in_window": 40
     },
     "ahram": {
       "status": "ok",
-      "fetched": 1,
-      "in_window": 99
+      "fetched": 2,
+      "in_window": 95
     },
     "adgm": {
       "status": "ok",
@@ -247,7 +245,7 @@
     "arabianbusiness_people": {
       "status": "ok",
       "fetched": 0,
-      "in_window": 5
+      "in_window": 4
     },
     "gulfbusiness_people": {
       "status": "ok",
@@ -267,7 +265,7 @@
     "national_culture": {
       "status": "ok",
       "fetched": 0,
-      "in_window": 38
+      "in_window": 34
     },
     "q_culture": {
       "status": "ok",
@@ -281,59 +279,59 @@
     }
   },
   "consecutive_empty": {
-    "bloomberg": 14,
+    "bloomberg": 15,
     "reuters": 0,
-    "thenational": 21,
-    "agbi": 5842,
-    "ft": 4,
-    "zawya": 5,
+    "thenational": 22,
+    "agbi": 5843,
+    "ft": 5,
+    "zawya": 6,
     "arabnews": 0,
-    "wsj": 7,
-    "nyt": 12,
+    "wsj": 8,
+    "nyt": 13,
     "wam": 0,
-    "arabianbusiness": 61,
-    "forbesme": 5,
-    "meed": 138,
-    "semafor": 10,
-    "argaam": 181,
-    "spa": 8,
+    "arabianbusiness": 62,
+    "forbesme": 0,
+    "meed": 139,
+    "semafor": 11,
+    "argaam": 182,
+    "spa": 0,
     "khaleejtimes": 0,
     "gulfnews": 0,
-    "intelligenceonline": 10465,
+    "intelligenceonline": 10466,
     "peninsula": 0,
     "q_sovereign_funds": 0,
-    "q_energy_champions": 15,
-    "q_ports_logistics": 9,
-    "q_giga_projects": 9,
-    "q_gulf_tech": 13,
-    "q_hormuz": 18,
-    "tradewinds": 68,
-    "lloydslist": 35,
-    "argus": 60,
-    "energyintel": 18,
-    "upstream": 52,
-    "gcaptain": 269,
-    "marineinsight": 297,
-    "tradearabia": 1194,
-    "saudigazette": 0,
-    "q_listings": 777,
-    "q_small_funds": 882,
-    "gulftimes": 10,
-    "moroccoworld": 1,
+    "q_energy_champions": 16,
+    "q_ports_logistics": 0,
+    "q_giga_projects": 10,
+    "q_gulf_tech": 14,
+    "q_hormuz": 19,
+    "tradewinds": 69,
+    "lloydslist": 36,
+    "argus": 61,
+    "energyintel": 19,
+    "upstream": 53,
+    "gcaptain": 270,
+    "marineinsight": 298,
+    "tradearabia": 1195,
+    "saudigazette": 1,
+    "q_listings": 778,
+    "q_small_funds": 883,
+    "gulftimes": 11,
+    "moroccoworld": 2,
     "ahram": 0,
     "adgm": 0,
-    "difc": 1476,
+    "difc": 1477,
     "dfsa": 0,
-    "admediaoffice": 6679,
-    "dubaimediaoffice": 1556,
-    "zawya_people": 6,
-    "arabianbusiness_people": 15,
-    "gulfbusiness_people": 18,
-    "q_bankers": 7041,
-    "q_royals": 435,
-    "national_culture": 11,
-    "q_culture": 96,
-    "calcalist": 6
+    "admediaoffice": 6680,
+    "dubaimediaoffice": 1557,
+    "zawya_people": 7,
+    "arabianbusiness_people": 16,
+    "gulfbusiness_people": 19,
+    "q_bankers": 7042,
+    "q_royals": 436,
+    "national_culture": 12,
+    "q_culture": 97,
+    "calcalist": 7
   },
   "consecutive_parse_fail": {
     "bloomberg": 0,
