@@ -1,11 +1,11 @@
 {
-  "started_at": "2026-12-14T20:46:24+00:00",
-  "finished_at": "2026-12-14T20:46:42+00:00",
-  "duration_seconds": 18.8,
+  "started_at": "2026-12-14T21:01:26+00:00",
+  "finished_at": "2026-12-14T21:01:50+00:00",
+  "duration_seconds": 24.2,
   "dispatch_interval_seconds": 900,
   "items": {
-    "fetched": 22,
-    "fresh": 10,
+    "fetched": 20,
+    "fresh": 8,
     "relevant": 0,
     "unseen": 0,
     "unique": 0
@@ -16,8 +16,8 @@
   "sources": {
     "bloomberg": {
       "status": "ok",
-      "fetched": 1,
-      "in_window": 78
+      "fetched": 2,
+      "in_window": 71
     },
     "reuters": {
       "status": "ok",
@@ -41,7 +41,7 @@
     "zawya": {
       "status": "ok",
       "fetched": 0,
-      "in_window": 87
+      "in_window": 88
     },
     "arabnews": {
       "status": "ok",
@@ -51,7 +51,7 @@
     "wsj": {
       "status": "ok",
       "fetched": 0,
-      "in_window": 12
+      "in_window": 13
     },
     "nyt": {
       "status": "ok",
@@ -60,8 +60,8 @@
     },
     "wam": {
       "status": "ok",
-      "fetched": 1,
-      "in_window": 83
+      "fetched": 0,
+      "in_window": 82
     },
     "arabianbusiness": {
       "status": "ok",
@@ -70,7 +70,7 @@
     },
     "forbesme": {
       "status": "ok",
-      "fetched": 1,
+      "fetched": 0,
       "in_window": 500
     },
     "meed": {
@@ -86,16 +86,16 @@
     "argaam": {
       "status": "ok",
       "fetched": 0,
-      "in_window": 58
+      "in_window": 57
     },
     "spa": {
       "status": "ok",
-      "fetched": 0,
-      "in_window": 31
+      "fetched": 1,
+      "in_window": 33
     },
     "khaleejtimes": {
       "status": "ok",
-      "fetched": 1,
+      "fetched": 0,
       "in_window": 100
     },
     "gulfnews": {
@@ -111,7 +111,7 @@
     "peninsula": {
       "status": "ok",
       "fetched": 1,
-      "in_window": 95
+      "in_window": 93
     },
     "q_sovereign_funds": {
       "status": "ok",
@@ -140,13 +140,13 @@
     },
     "q_hormuz": {
       "status": "ok",
-      "fetched": 1,
+      "fetched": 0,
       "in_window": 100
     },
     "tradewinds": {
       "status": "ok",
       "fetched": 0,
-      "in_window": 13
+      "in_window": 15
     },
     "lloydslist": {
       "status": "ok",
@@ -166,7 +166,7 @@
     "upstream": {
       "status": "ok",
       "fetched": 0,
-      "in_window": 11
+      "in_window": 10
     },
     "gcaptain": {
       "status": "ok",
@@ -201,16 +201,16 @@
     "gulftimes": {
       "status": "ok",
       "fetched": 0,
-      "in_window": 82
+      "in_window": 39
     },
     "moroccoworld": {
       "status": "ok",
       "fetched": 2,
-      "in_window": 49
+      "in_window": 51
     },
     "ahram": {
       "status": "ok",
-      "fetched": 0,
+      "fetched": 1,
       "in_window": 100
     },
     "adgm": {
@@ -241,7 +241,7 @@
     "zawya_people": {
       "status": "ok",
       "fetched": 0,
-      "in_window": 31
+      "in_window": 33
     },
     "arabianbusiness_people": {
       "status": "ok",
@@ -249,9 +249,8 @@
       "in_window": 8
     },
     "gulfbusiness_people": {
-      "status": "ok",
-      "fetched": 0,
-      "in_window": 6
+      "status": "error",
+      "detail": "HTTPError: HTTP 429 from https://news.google.com/rss/search?q=site:gulfbusiness.com%20(appoints%20OR%20appointed%20OR%20CEO%20OR%20\"managing%20director\"%20OR%20interview)%20when:1d&hl=en-US&gl=US&ceid=US:en"
     },
     "q_bankers": {
       "status": "ok",
@@ -261,11 +260,11 @@
     "q_royals": {
       "status": "ok",
       "fetched": 0,
-      "in_window": 77
+      "in_window": 78
     },
     "national_culture": {
       "status": "ok",
-      "fetched": 2,
+      "fetched": 1,
       "in_window": 52
     },
     "q_culture": {
@@ -281,58 +280,58 @@
   },
   "consecutive_empty": {
     "bloomberg": 0,
-    "reuters": 2,
-    "thenational": 24,
-    "agbi": 6059,
-    "ft": 30,
-    "zawya": 4,
-    "arabnews": 1,
-    "wsj": 3,
-    "nyt": 41,
-    "wam": 0,
-    "arabianbusiness": 28,
-    "forbesme": 0,
-    "meed": 28,
-    "semafor": 14,
-    "argaam": 6,
-    "spa": 1,
-    "khaleejtimes": 0,
-    "gulfnews": 2,
-    "intelligenceonline": 10682,
+    "reuters": 3,
+    "thenational": 25,
+    "agbi": 6060,
+    "ft": 31,
+    "zawya": 5,
+    "arabnews": 2,
+    "wsj": 4,
+    "nyt": 42,
+    "wam": 1,
+    "arabianbusiness": 29,
+    "forbesme": 1,
+    "meed": 29,
+    "semafor": 15,
+    "argaam": 7,
+    "spa": 0,
+    "khaleejtimes": 1,
+    "gulfnews": 3,
+    "intelligenceonline": 10683,
     "peninsula": 0,
-    "q_sovereign_funds": 17,
-    "q_energy_champions": 5,
-    "q_ports_logistics": 6,
-    "q_giga_projects": 8,
-    "q_gulf_tech": 6,
-    "q_hormuz": 0,
-    "tradewinds": 8,
-    "lloydslist": 10,
-    "argus": 17,
-    "energyintel": 6,
-    "upstream": 6,
-    "gcaptain": 15,
-    "marineinsight": 26,
-    "tradearabia": 52,
-    "saudigazette": 1,
-    "q_listings": 994,
-    "q_small_funds": 1099,
-    "gulftimes": 7,
+    "q_sovereign_funds": 18,
+    "q_energy_champions": 6,
+    "q_ports_logistics": 7,
+    "q_giga_projects": 9,
+    "q_gulf_tech": 7,
+    "q_hormuz": 1,
+    "tradewinds": 9,
+    "lloydslist": 11,
+    "argus": 18,
+    "energyintel": 7,
+    "upstream": 7,
+    "gcaptain": 16,
+    "marineinsight": 27,
+    "tradearabia": 53,
+    "saudigazette": 2,
+    "q_listings": 995,
+    "q_small_funds": 1100,
+    "gulftimes": 8,
     "moroccoworld": 0,
-    "ahram": 5,
+    "ahram": 0,
     "adgm": 0,
-    "difc": 1693,
-    "dfsa": 36,
-    "admediaoffice": 6896,
-    "dubaimediaoffice": 1773,
-    "zawya_people": 14,
-    "arabianbusiness_people": 3,
-    "gulfbusiness_people": 15,
-    "q_bankers": 7258,
-    "q_royals": 652,
+    "difc": 1694,
+    "dfsa": 37,
+    "admediaoffice": 6897,
+    "dubaimediaoffice": 1774,
+    "zawya_people": 15,
+    "arabianbusiness_people": 4,
+    "gulfbusiness_people": 16,
+    "q_bankers": 7259,
+    "q_royals": 653,
     "national_culture": 0,
-    "q_culture": 34,
-    "calcalist": 1
+    "q_culture": 35,
+    "calcalist": 2
   },
   "consecutive_parse_fail": {
     "bloomberg": 0,
