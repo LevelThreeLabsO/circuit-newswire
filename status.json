@@ -1,7 +1,7 @@
 {
-  "started_at": "2026-12-17T01:01:40+00:00",
-  "finished_at": "2026-12-17T01:02:05+00:00",
-  "duration_seconds": 24.9,
+  "started_at": "2026-12-17T01:04:11+00:00",
+  "finished_at": "2026-12-17T01:04:31+00:00",
+  "duration_seconds": 19.8,
   "dispatch_interval_seconds": 900,
   "items": {
     "fetched": 15,
@@ -17,7 +17,7 @@
     "bloomberg": {
       "status": "ok",
       "fetched": 0,
-      "in_window": 51
+      "in_window": 47
     },
     "reuters": {
       "status": "ok",
@@ -51,7 +51,7 @@
     "wsj": {
       "status": "ok",
       "fetched": 0,
-      "in_window": 19
+      "in_window": 18
     },
     "nyt": {
       "status": "ok",
@@ -64,8 +64,9 @@
       "in_window": 90
     },
     "arabianbusiness": {
-      "status": "error",
-      "detail": "HTTPError: HTTP 429 from https://news.google.com/rss/search?q=site:arabianbusiness.com%20when:1d&hl=en-US&gl=US&ceid=US:en"
+      "status": "ok",
+      "fetched": 0,
+      "in_window": 5
     },
     "forbesme": {
       "status": "ok",
@@ -80,12 +81,12 @@
     "semafor": {
       "status": "ok",
       "fetched": 0,
-      "in_window": 31
+      "in_window": 30
     },
     "argaam": {
       "status": "ok",
       "fetched": 0,
-      "in_window": 38
+      "in_window": 37
     },
     "spa": {
       "status": "ok",
@@ -160,12 +161,12 @@
     "energyintel": {
       "status": "ok",
       "fetched": 0,
-      "in_window": 16
+      "in_window": 15
     },
     "upstream": {
       "status": "ok",
       "fetched": 0,
-      "in_window": 12
+      "in_window": 13
     },
     "gcaptain": {
       "status": "ok",
@@ -279,59 +280,59 @@
     }
   },
   "consecutive_empty": {
-    "bloomberg": 2,
-    "reuters": 2,
-    "thenational": 19,
-    "agbi": 6269,
-    "ft": 12,
-    "zawya": 28,
-    "arabnews": 1,
-    "wsj": 6,
-    "nyt": 47,
-    "wam": 11,
-    "arabianbusiness": 46,
-    "forbesme": 17,
-    "meed": 41,
-    "semafor": 9,
-    "argaam": 33,
-    "spa": 7,
-    "khaleejtimes": 14,
+    "bloomberg": 3,
+    "reuters": 3,
+    "thenational": 20,
+    "agbi": 6270,
+    "ft": 13,
+    "zawya": 29,
+    "arabnews": 2,
+    "wsj": 7,
+    "nyt": 48,
+    "wam": 12,
+    "arabianbusiness": 47,
+    "forbesme": 18,
+    "meed": 42,
+    "semafor": 10,
+    "argaam": 34,
+    "spa": 8,
+    "khaleejtimes": 15,
     "gulfnews": 0,
-    "intelligenceonline": 10892,
-    "peninsula": 10,
-    "q_sovereign_funds": 9,
-    "q_energy_champions": 5,
-    "q_ports_logistics": 32,
-    "q_giga_projects": 5,
-    "q_gulf_tech": 11,
-    "q_hormuz": 32,
-    "tradewinds": 23,
-    "lloydslist": 23,
-    "argus": 9,
-    "energyintel": 8,
-    "upstream": 6,
-    "gcaptain": 24,
-    "marineinsight": 143,
-    "tradearabia": 262,
-    "saudigazette": 9,
-    "q_listings": 1204,
-    "q_small_funds": 51,
-    "gulftimes": 14,
-    "moroccoworld": 8,
-    "ahram": 14,
+    "intelligenceonline": 10893,
+    "peninsula": 11,
+    "q_sovereign_funds": 10,
+    "q_energy_champions": 6,
+    "q_ports_logistics": 33,
+    "q_giga_projects": 6,
+    "q_gulf_tech": 12,
+    "q_hormuz": 33,
+    "tradewinds": 24,
+    "lloydslist": 24,
+    "argus": 10,
+    "energyintel": 9,
+    "upstream": 7,
+    "gcaptain": 25,
+    "marineinsight": 144,
+    "tradearabia": 263,
+    "saudigazette": 10,
+    "q_listings": 1205,
+    "q_small_funds": 52,
+    "gulftimes": 15,
+    "moroccoworld": 9,
+    "ahram": 15,
     "adgm": 0,
-    "difc": 1903,
+    "difc": 1904,
     "dfsa": 0,
-    "admediaoffice": 7106,
-    "dubaimediaoffice": 1983,
-    "zawya_people": 31,
-    "arabianbusiness_people": 49,
-    "gulfbusiness_people": 55,
-    "q_bankers": 7468,
-    "q_royals": 862,
-    "national_culture": 2,
-    "q_culture": 43,
-    "calcalist": 23
+    "admediaoffice": 7107,
+    "dubaimediaoffice": 1984,
+    "zawya_people": 32,
+    "arabianbusiness_people": 50,
+    "gulfbusiness_people": 56,
+    "q_bankers": 7469,
+    "q_royals": 863,
+    "national_culture": 3,
+    "q_culture": 44,
+    "calcalist": 24
   },
   "consecutive_parse_fail": {
     "bloomberg": 0,
