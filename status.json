@@ -1,24 +1,24 @@
 {
-  "started_at": "2026-12-25T10:46:27+00:00",
-  "finished_at": "2026-12-25T10:46:43+00:00",
-  "duration_seconds": 16.7,
+  "started_at": "2026-12-25T11:01:32+00:00",
+  "finished_at": "2026-12-25T11:01:50+00:00",
+  "duration_seconds": 18.3,
   "dispatch_interval_seconds": 900,
   "items": {
-    "fetched": 22,
-    "fresh": 10,
-    "relevant": 2,
+    "fetched": 28,
+    "fresh": 16,
+    "relevant": 4,
     "unseen": 2,
     "unique": 2,
     "posted": 2
   },
   "posted": 2,
   "delivered": true,
-  "last_posted_at": "2026-12-25T10:46:43+00:00",
+  "last_posted_at": "2026-12-25T11:01:50+00:00",
   "sources": {
     "bloomberg": {
       "status": "ok",
       "fetched": 0,
-      "in_window": 73
+      "in_window": 63
     },
     "reuters": {
       "status": "ok",
@@ -42,11 +42,11 @@
     "zawya": {
       "status": "ok",
       "fetched": 0,
-      "in_window": 52
+      "in_window": 45
     },
     "arabnews": {
       "status": "ok",
-      "fetched": 1,
+      "fetched": 3,
       "in_window": 100
     },
     "wsj": {
@@ -61,8 +61,8 @@
     },
     "wam": {
       "status": "ok",
-      "fetched": 1,
-      "in_window": 51
+      "fetched": 2,
+      "in_window": 52
     },
     "arabianbusiness": {
       "status": "ok",
@@ -71,7 +71,7 @@
     },
     "forbesme": {
       "status": "ok",
-      "fetched": 0,
+      "fetched": 1,
       "in_window": 500
     },
     "meed": {
@@ -87,22 +87,22 @@
     "argaam": {
       "status": "ok",
       "fetched": 0,
-      "in_window": 100
+      "in_window": 19
     },
     "spa": {
       "status": "ok",
-      "fetched": 0,
-      "in_window": 21
+      "fetched": 1,
+      "in_window": 19
     },
     "khaleejtimes": {
       "status": "ok",
       "fetched": 2,
-      "in_window": 88
+      "in_window": 89
     },
     "gulfnews": {
       "status": "ok",
       "fetched": 0,
-      "in_window": 59
+      "in_window": 57
     },
     "intelligenceonline": {
       "status": "ok",
@@ -112,7 +112,7 @@
     "peninsula": {
       "status": "ok",
       "fetched": 2,
-      "in_window": 64
+      "in_window": 60
     },
     "q_sovereign_funds": {
       "status": "ok",
@@ -141,7 +141,7 @@
     },
     "q_hormuz": {
       "status": "ok",
-      "fetched": 0,
+      "fetched": 1,
       "in_window": 100
     },
     "tradewinds": {
@@ -157,7 +157,7 @@
     "argus": {
       "status": "ok",
       "fetched": 0,
-      "in_window": 18
+      "in_window": 16
     },
     "energyintel": {
       "status": "ok",
@@ -167,7 +167,7 @@
     "upstream": {
       "status": "ok",
       "fetched": 0,
-      "in_window": 5
+      "in_window": 4
     },
     "gcaptain": {
       "status": "ok",
@@ -186,7 +186,7 @@
     },
     "saudigazette": {
       "status": "ok",
-      "fetched": 1,
+      "fetched": 0,
       "in_window": 50
     },
     "q_listings": {
@@ -202,12 +202,12 @@
     "gulftimes": {
       "status": "ok",
       "fetched": 0,
-      "in_window": 43
+      "in_window": 42
     },
     "moroccoworld": {
       "status": "ok",
-      "fetched": 1,
-      "in_window": 53
+      "fetched": 2,
+      "in_window": 56
     },
     "ahram": {
       "status": "ok",
@@ -240,9 +240,8 @@
       "in_window": 0
     },
     "zawya_people": {
-      "status": "ok",
-      "fetched": 0,
-      "in_window": 100
+      "status": "error",
+      "detail": "HTTPError: HTTP 429 from https://news.google.com/rss/search?q=site:zawya.com%20(appoints%20OR%20appointed%20OR%20\"named%20CEO\"%20OR%20\"chief%20executive\"%20OR%20promoted%20OR%20\"steps%20down\"%20OR%20\"managing%20director\")%20when:1d&hl=en-US&gl=US&ceid=US:en"
     },
     "arabianbusiness_people": {
       "status": "ok",
@@ -277,62 +276,62 @@
     "calcalist": {
       "status": "ok",
       "fetched": 1,
-      "in_window": 11
+      "in_window": 12
     }
   },
   "consecutive_empty": {
-    "bloomberg": 2,
-    "reuters": 46,
-    "thenational": 8,
-    "agbi": 7099,
-    "ft": 203,
-    "zawya": 3,
+    "bloomberg": 3,
+    "reuters": 47,
+    "thenational": 9,
+    "agbi": 7100,
+    "ft": 204,
+    "zawya": 4,
     "arabnews": 0,
-    "wsj": 3,
-    "nyt": 22,
+    "wsj": 4,
+    "nyt": 23,
     "wam": 0,
-    "arabianbusiness": 79,
-    "forbesme": 3,
-    "meed": 8,
-    "semafor": 48,
-    "argaam": 27,
-    "spa": 66,
+    "arabianbusiness": 80,
+    "forbesme": 0,
+    "meed": 9,
+    "semafor": 49,
+    "argaam": 28,
+    "spa": 0,
     "khaleejtimes": 0,
-    "gulfnews": 2,
-    "intelligenceonline": 11722,
+    "gulfnews": 3,
+    "intelligenceonline": 11723,
     "peninsula": 0,
-    "q_sovereign_funds": 65,
-    "q_energy_champions": 19,
-    "q_ports_logistics": 81,
-    "q_giga_projects": 64,
-    "q_gulf_tech": 90,
-    "q_hormuz": 4,
-    "tradewinds": 32,
-    "lloydslist": 98,
-    "argus": 49,
-    "energyintel": 50,
-    "upstream": 71,
-    "gcaptain": 165,
-    "marineinsight": 88,
-    "tradearabia": 220,
-    "saudigazette": 0,
-    "q_listings": 2034,
-    "q_small_funds": 710,
-    "gulftimes": 78,
+    "q_sovereign_funds": 66,
+    "q_energy_champions": 20,
+    "q_ports_logistics": 82,
+    "q_giga_projects": 65,
+    "q_gulf_tech": 91,
+    "q_hormuz": 0,
+    "tradewinds": 33,
+    "lloydslist": 99,
+    "argus": 50,
+    "energyintel": 51,
+    "upstream": 72,
+    "gcaptain": 166,
+    "marineinsight": 89,
+    "tradearabia": 221,
+    "saudigazette": 1,
+    "q_listings": 2035,
+    "q_small_funds": 711,
+    "gulftimes": 79,
     "moroccoworld": 0,
     "ahram": 0,
     "adgm": 0,
-    "difc": 2733,
-    "dfsa": 486,
-    "admediaoffice": 7936,
-    "dubaimediaoffice": 2813,
-    "zawya_people": 1,
-    "arabianbusiness_people": 91,
-    "gulfbusiness_people": 85,
-    "q_bankers": 8298,
-    "q_royals": 1692,
-    "national_culture": 2,
-    "q_culture": 591,
+    "difc": 2734,
+    "dfsa": 487,
+    "admediaoffice": 7937,
+    "dubaimediaoffice": 2814,
+    "zawya_people": 2,
+    "arabianbusiness_people": 92,
+    "gulfbusiness_people": 86,
+    "q_bankers": 8299,
+    "q_royals": 1693,
+    "national_culture": 3,
+    "q_culture": 592,
     "calcalist": 0
   },
   "consecutive_parse_fail": {
