@@ -1,28 +1,29 @@
 {
-  "started_at": "2026-12-26T15:46:28+00:00",
-  "finished_at": "2026-12-26T15:46:48+00:00",
-  "duration_seconds": 19.8,
+  "started_at": "2026-12-26T16:01:35+00:00",
+  "finished_at": "2026-12-26T16:01:57+00:00",
+  "duration_seconds": 21.7,
   "dispatch_interval_seconds": 900,
   "items": {
-    "fetched": 6,
-    "fresh": 6,
-    "relevant": 0,
-    "unseen": 0,
-    "unique": 0
+    "fetched": 4,
+    "fresh": 4,
+    "relevant": 1,
+    "unseen": 1,
+    "unique": 1,
+    "posted": 1
   },
-  "posted": 0,
-  "delivered": null,
-  "last_posted_at": "2026-12-26T14:13:39+00:00",
+  "posted": 1,
+  "delivered": true,
+  "last_posted_at": "2026-12-26T16:01:57+00:00",
   "sources": {
     "bloomberg": {
       "status": "ok",
       "fetched": 0,
-      "in_window": 29
+      "in_window": 26
     },
     "reuters": {
       "status": "ok",
-      "fetched": 1,
-      "in_window": 28
+      "fetched": 0,
+      "in_window": 30
     },
     "thenational": {
       "status": "ok",
@@ -44,9 +45,8 @@
       "in_window": 2
     },
     "arabnews": {
-      "status": "ok",
-      "fetched": 0,
-      "in_window": 100
+      "status": "error",
+      "detail": "HTTPError: HTTP 429 from https://news.google.com/rss/search?q=site:arabnews.com%20(business%20OR%20economy%20OR%20investment%20OR%20energy%20OR%20PIF%20OR%20Aramco)%20when:1d&hl=en-US&gl=US&ceid=US:en"
     },
     "wsj": {
       "status": "ok",
@@ -56,12 +56,12 @@
     "nyt": {
       "status": "ok",
       "fetched": 0,
-      "in_window": 4
+      "in_window": 3
     },
     "wam": {
       "status": "ok",
       "fetched": 0,
-      "in_window": 25
+      "in_window": 24
     },
     "arabianbusiness": {
       "status": "ok",
@@ -91,12 +91,12 @@
     "spa": {
       "status": "ok",
       "fetched": 0,
-      "in_window": 13
+      "in_window": 16
     },
     "khaleejtimes": {
       "status": "ok",
-      "fetched": 1,
-      "in_window": 52
+      "fetched": 0,
+      "in_window": 50
     },
     "gulfnews": {
       "status": "ok",
@@ -111,7 +111,7 @@
     "peninsula": {
       "status": "ok",
       "fetched": 1,
-      "in_window": 48
+      "in_window": 45
     },
     "q_sovereign_funds": {
       "status": "ok",
@@ -181,7 +181,7 @@
     "tradearabia": {
       "status": "ok",
       "fetched": 0,
-      "in_window": 8
+      "in_window": 6
     },
     "saudigazette": {
       "status": "ok",
@@ -201,17 +201,17 @@
     "gulftimes": {
       "status": "ok",
       "fetched": 0,
-      "in_window": 45
+      "in_window": 42
     },
     "moroccoworld": {
       "status": "ok",
-      "fetched": 0,
-      "in_window": 36
+      "fetched": 1,
+      "in_window": 37
     },
     "ahram": {
       "status": "ok",
-      "fetched": 3,
-      "in_window": 76
+      "fetched": 2,
+      "in_window": 75
     },
     "adgm": {
       "status": "ok",
@@ -266,7 +266,7 @@
     "national_culture": {
       "status": "ok",
       "fetched": 0,
-      "in_window": 30
+      "in_window": 29
     },
     "q_culture": {
       "status": "ok",
@@ -280,59 +280,59 @@
     }
   },
   "consecutive_empty": {
-    "bloomberg": 70,
-    "reuters": 0,
-    "thenational": 23,
-    "agbi": 7220,
-    "ft": 324,
-    "zawya": 16,
-    "arabnews": 2,
-    "wsj": 1,
-    "nyt": 98,
-    "wam": 3,
-    "arabianbusiness": 111,
-    "forbesme": 1,
-    "meed": 129,
-    "semafor": 117,
-    "argaam": 22,
-    "spa": 16,
-    "khaleejtimes": 0,
-    "gulfnews": 2,
-    "intelligenceonline": 11843,
+    "bloomberg": 71,
+    "reuters": 1,
+    "thenational": 24,
+    "agbi": 7221,
+    "ft": 325,
+    "zawya": 17,
+    "arabnews": 3,
+    "wsj": 2,
+    "nyt": 99,
+    "wam": 4,
+    "arabianbusiness": 112,
+    "forbesme": 2,
+    "meed": 130,
+    "semafor": 118,
+    "argaam": 23,
+    "spa": 17,
+    "khaleejtimes": 1,
+    "gulfnews": 3,
+    "intelligenceonline": 11844,
     "peninsula": 0,
-    "q_sovereign_funds": 91,
-    "q_energy_champions": 15,
-    "q_ports_logistics": 20,
-    "q_giga_projects": 11,
-    "q_gulf_tech": 94,
-    "q_hormuz": 15,
-    "tradewinds": 153,
-    "lloydslist": 219,
-    "argus": 48,
-    "energyintel": 171,
-    "upstream": 192,
-    "gcaptain": 286,
-    "marineinsight": 29,
-    "tradearabia": 341,
-    "saudigazette": 75,
-    "q_listings": 2155,
-    "q_small_funds": 831,
-    "gulftimes": 15,
-    "moroccoworld": 4,
+    "q_sovereign_funds": 92,
+    "q_energy_champions": 16,
+    "q_ports_logistics": 21,
+    "q_giga_projects": 12,
+    "q_gulf_tech": 95,
+    "q_hormuz": 16,
+    "tradewinds": 154,
+    "lloydslist": 220,
+    "argus": 49,
+    "energyintel": 172,
+    "upstream": 193,
+    "gcaptain": 287,
+    "marineinsight": 30,
+    "tradearabia": 342,
+    "saudigazette": 76,
+    "q_listings": 2156,
+    "q_small_funds": 832,
+    "gulftimes": 16,
+    "moroccoworld": 0,
     "ahram": 0,
-    "adgm": 117,
-    "difc": 2854,
-    "dfsa": 607,
-    "admediaoffice": 8057,
-    "dubaimediaoffice": 2934,
-    "zawya_people": 16,
-    "arabianbusiness_people": 212,
-    "gulfbusiness_people": 206,
-    "q_bankers": 8419,
-    "q_royals": 1813,
-    "national_culture": 9,
-    "q_culture": 712,
-    "calcalist": 12
+    "adgm": 118,
+    "difc": 2855,
+    "dfsa": 608,
+    "admediaoffice": 8058,
+    "dubaimediaoffice": 2935,
+    "zawya_people": 17,
+    "arabianbusiness_people": 213,
+    "gulfbusiness_people": 207,
+    "q_bankers": 8420,
+    "q_royals": 1814,
+    "national_culture": 10,
+    "q_culture": 713,
+    "calcalist": 13
   },
   "consecutive_parse_fail": {
     "bloomberg": 0,
