@@ -1,12 +1,12 @@
 {
-  "started_at": "2026-12-28T18:46:28+00:00",
-  "finished_at": "2026-12-28T18:46:45+00:00",
-  "duration_seconds": 17.3,
+  "started_at": "2026-12-28T19:01:31+00:00",
+  "finished_at": "2026-12-28T19:01:50+00:00",
+  "duration_seconds": 18.7,
   "dispatch_interval_seconds": 900,
   "items": {
-    "fetched": 11,
-    "fresh": 11,
-    "relevant": 1,
+    "fetched": 6,
+    "fresh": 6,
+    "relevant": 0,
     "unseen": 0,
     "unique": 0
   },
@@ -17,12 +17,12 @@
     "bloomberg": {
       "status": "ok",
       "fetched": 0,
-      "in_window": 30
+      "in_window": 33
     },
     "reuters": {
       "status": "ok",
       "fetched": 1,
-      "in_window": 55
+      "in_window": 56
     },
     "thenational": {
       "status": "ok",
@@ -61,16 +61,16 @@
     "wam": {
       "status": "ok",
       "fetched": 0,
-      "in_window": 59
+      "in_window": 55
     },
     "arabianbusiness": {
       "status": "ok",
       "fetched": 0,
-      "in_window": 2
+      "in_window": 3
     },
     "forbesme": {
       "status": "ok",
-      "fetched": 0,
+      "fetched": 1,
       "in_window": 500
     },
     "meed": {
@@ -89,19 +89,18 @@
       "in_window": 100
     },
     "spa": {
-      "status": "ok",
-      "fetched": 0,
-      "in_window": 21
+      "status": "error",
+      "detail": "HTTPError: HTTP 429 from https://news.google.com/rss/search?q=site:spa.gov.sa%20(investment%20OR%20economy%20OR%20energy%20OR%20agreement%20OR%20fund)%20when:1d&hl=en-US&gl=US&ceid=US:en"
     },
     "khaleejtimes": {
       "status": "ok",
-      "fetched": 1,
+      "fetched": 0,
       "in_window": 100
     },
     "gulfnews": {
       "status": "ok",
       "fetched": 0,
-      "in_window": 76
+      "in_window": 75
     },
     "intelligenceonline": {
       "status": "ok",
@@ -110,7 +109,7 @@
     },
     "peninsula": {
       "status": "ok",
-      "fetched": 3,
+      "fetched": 2,
       "in_window": 100
     },
     "q_sovereign_funds": {
@@ -140,7 +139,7 @@
     },
     "q_hormuz": {
       "status": "ok",
-      "fetched": 1,
+      "fetched": 0,
       "in_window": 100
     },
     "tradewinds": {
@@ -156,7 +155,7 @@
     "argus": {
       "status": "ok",
       "fetched": 0,
-      "in_window": 51
+      "in_window": 56
     },
     "energyintel": {
       "status": "ok",
@@ -181,11 +180,11 @@
     "tradearabia": {
       "status": "ok",
       "fetched": 0,
-      "in_window": 22
+      "in_window": 21
     },
     "saudigazette": {
       "status": "ok",
-      "fetched": 1,
+      "fetched": 0,
       "in_window": 50
     },
     "q_listings": {
@@ -205,8 +204,8 @@
     },
     "moroccoworld": {
       "status": "ok",
-      "fetched": 2,
-      "in_window": 56
+      "fetched": 1,
+      "in_window": 53
     },
     "ahram": {
       "status": "ok",
@@ -264,9 +263,8 @@
       "in_window": 78
     },
     "national_culture": {
-      "status": "ok",
-      "fetched": 2,
-      "in_window": 48
+      "status": "error",
+      "detail": "HTTPError: HTTP 429 from https://news.google.com/rss/search?q=site:thenationalnews.com%20(arts%20OR%20culture%20OR%20museum%20OR%20festival%20OR%20exhibition%20OR%20film%20OR%20fashion%20OR%20concert%20OR%20gallery%20OR%20biennale)%20when:1d&hl=en-US&gl=US&ceid=US:en"
     },
     "q_culture": {
       "status": "ok",
@@ -275,64 +273,64 @@
     },
     "calcalist": {
       "status": "ok",
-      "fetched": 0,
-      "in_window": 19
+      "fetched": 1,
+      "in_window": 20
     }
   },
   "consecutive_empty": {
-    "bloomberg": 3,
+    "bloomberg": 4,
     "reuters": 0,
-    "thenational": 9,
-    "agbi": 7408,
-    "ft": 86,
-    "zawya": 10,
-    "arabnews": 1,
-    "wsj": 27,
-    "nyt": 286,
-    "wam": 3,
-    "arabianbusiness": 25,
-    "forbesme": 3,
-    "meed": 46,
-    "semafor": 4,
-    "argaam": 7,
-    "spa": 2,
-    "khaleejtimes": 0,
-    "gulfnews": 1,
-    "intelligenceonline": 12031,
+    "thenational": 10,
+    "agbi": 7409,
+    "ft": 87,
+    "zawya": 11,
+    "arabnews": 2,
+    "wsj": 28,
+    "nyt": 287,
+    "wam": 4,
+    "arabianbusiness": 26,
+    "forbesme": 0,
+    "meed": 47,
+    "semafor": 5,
+    "argaam": 8,
+    "spa": 3,
+    "khaleejtimes": 1,
+    "gulfnews": 2,
+    "intelligenceonline": 12032,
     "peninsula": 0,
-    "q_sovereign_funds": 15,
-    "q_energy_champions": 48,
-    "q_ports_logistics": 3,
-    "q_giga_projects": 26,
-    "q_gulf_tech": 11,
-    "q_hormuz": 0,
-    "tradewinds": 20,
-    "lloydslist": 407,
-    "argus": 6,
-    "energyintel": 1,
-    "upstream": 38,
-    "gcaptain": 474,
-    "marineinsight": 24,
-    "tradearabia": 44,
-    "saudigazette": 0,
-    "q_listings": 2343,
-    "q_small_funds": 97,
-    "gulftimes": 15,
+    "q_sovereign_funds": 16,
+    "q_energy_champions": 49,
+    "q_ports_logistics": 4,
+    "q_giga_projects": 27,
+    "q_gulf_tech": 12,
+    "q_hormuz": 1,
+    "tradewinds": 21,
+    "lloydslist": 408,
+    "argus": 7,
+    "energyintel": 2,
+    "upstream": 39,
+    "gcaptain": 475,
+    "marineinsight": 25,
+    "tradearabia": 45,
+    "saudigazette": 1,
+    "q_listings": 2344,
+    "q_small_funds": 98,
+    "gulftimes": 16,
     "moroccoworld": 0,
-    "ahram": 7,
-    "adgm": 305,
-    "difc": 3042,
-    "dfsa": 795,
-    "admediaoffice": 8245,
-    "dubaimediaoffice": 3122,
-    "zawya_people": 9,
-    "arabianbusiness_people": 30,
-    "gulfbusiness_people": 27,
-    "q_bankers": 8607,
-    "q_royals": 2001,
-    "national_culture": 0,
-    "q_culture": 900,
-    "calcalist": 4
+    "ahram": 8,
+    "adgm": 306,
+    "difc": 3043,
+    "dfsa": 796,
+    "admediaoffice": 8246,
+    "dubaimediaoffice": 3123,
+    "zawya_people": 10,
+    "arabianbusiness_people": 31,
+    "gulfbusiness_people": 28,
+    "q_bankers": 8608,
+    "q_royals": 2002,
+    "national_culture": 1,
+    "q_culture": 901,
+    "calcalist": 0
   },
   "consecutive_parse_fail": {
     "bloomberg": 0,
