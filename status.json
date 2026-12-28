@@ -1,67 +1,339 @@
 {
-  "started_at": "2026-12-28T19:17:05+00:00",
-  "finished_at": "2026-12-28T19:17:05+00:00",
-  "duration_seconds": 0.0,
+  "started_at": "2026-12-28T19:31:41+00:00",
+  "finished_at": "2026-12-28T19:32:02+00:00",
+  "duration_seconds": 20.6,
   "dispatch_interval_seconds": 900,
-  "items": {},
-  "posted": 0,
-  "delivered": null,
-  "last_posted_at": "2026-12-28T18:31:46+00:00",
-  "sources": {},
+  "items": {
+    "fetched": 15,
+    "fresh": 15,
+    "relevant": 2,
+    "unseen": 2,
+    "unique": 2,
+    "posted": 2
+  },
+  "posted": 2,
+  "delivered": true,
+  "last_posted_at": "2026-12-28T19:32:02+00:00",
+  "sources": {
+    "bloomberg": {
+      "status": "ok",
+      "fetched": 0,
+      "in_window": 35
+    },
+    "reuters": {
+      "status": "ok",
+      "fetched": 1,
+      "in_window": 60
+    },
+    "thenational": {
+      "status": "ok",
+      "fetched": 1,
+      "in_window": 100
+    },
+    "agbi": {
+      "status": "error",
+      "detail": "HTTPError: 405 Client Error: Not Allowed for url: https://www.agbi.com/feed/"
+    },
+    "ft": {
+      "status": "ok",
+      "fetched": 0,
+      "in_window": 25
+    },
+    "zawya": {
+      "status": "ok",
+      "fetched": 0,
+      "in_window": 76
+    },
+    "arabnews": {
+      "status": "ok",
+      "fetched": 0,
+      "in_window": 100
+    },
+    "wsj": {
+      "status": "ok",
+      "fetched": 0,
+      "in_window": 5
+    },
+    "nyt": {
+      "status": "ok",
+      "fetched": 0,
+      "in_window": 2
+    },
+    "wam": {
+      "status": "ok",
+      "fetched": 0,
+      "in_window": 55
+    },
+    "arabianbusiness": {
+      "status": "ok",
+      "fetched": 0,
+      "in_window": 3
+    },
+    "forbesme": {
+      "status": "ok",
+      "fetched": 2,
+      "in_window": 500
+    },
+    "meed": {
+      "status": "ok",
+      "fetched": 0,
+      "in_window": 1
+    },
+    "semafor": {
+      "status": "ok",
+      "fetched": 2,
+      "in_window": 23
+    },
+    "argaam": {
+      "status": "ok",
+      "fetched": 0,
+      "in_window": 100
+    },
+    "spa": {
+      "status": "ok",
+      "fetched": 0,
+      "in_window": 20
+    },
+    "khaleejtimes": {
+      "status": "ok",
+      "fetched": 0,
+      "in_window": 100
+    },
+    "gulfnews": {
+      "status": "ok",
+      "fetched": 1,
+      "in_window": 75
+    },
+    "intelligenceonline": {
+      "status": "ok",
+      "fetched": 0,
+      "in_window": 50
+    },
+    "peninsula": {
+      "status": "ok",
+      "fetched": 1,
+      "in_window": 100
+    },
+    "q_sovereign_funds": {
+      "status": "ok",
+      "fetched": 0,
+      "in_window": 100
+    },
+    "q_energy_champions": {
+      "status": "ok",
+      "fetched": 0,
+      "in_window": 100
+    },
+    "q_ports_logistics": {
+      "status": "ok",
+      "fetched": 0,
+      "in_window": 100
+    },
+    "q_giga_projects": {
+      "status": "ok",
+      "fetched": 0,
+      "in_window": 100
+    },
+    "q_gulf_tech": {
+      "status": "ok",
+      "fetched": 0,
+      "in_window": 100
+    },
+    "q_hormuz": {
+      "status": "ok",
+      "fetched": 2,
+      "in_window": 100
+    },
+    "tradewinds": {
+      "status": "ok",
+      "fetched": 0,
+      "in_window": 4
+    },
+    "lloydslist": {
+      "status": "ok",
+      "fetched": 0,
+      "in_window": 0
+    },
+    "argus": {
+      "status": "ok",
+      "fetched": 0,
+      "in_window": 59
+    },
+    "energyintel": {
+      "status": "ok",
+      "fetched": 0,
+      "in_window": 4
+    },
+    "upstream": {
+      "status": "ok",
+      "fetched": 0,
+      "in_window": 2
+    },
+    "gcaptain": {
+      "status": "ok",
+      "fetched": 0,
+      "in_window": 12
+    },
+    "marineinsight": {
+      "status": "ok",
+      "fetched": 0,
+      "in_window": 15
+    },
+    "tradearabia": {
+      "status": "ok",
+      "fetched": 0,
+      "in_window": 20
+    },
+    "saudigazette": {
+      "status": "ok",
+      "fetched": 1,
+      "in_window": 50
+    },
+    "q_listings": {
+      "status": "ok",
+      "fetched": 0,
+      "in_window": 100
+    },
+    "q_small_funds": {
+      "status": "ok",
+      "fetched": 0,
+      "in_window": 100
+    },
+    "gulftimes": {
+      "status": "ok",
+      "fetched": 0,
+      "in_window": 100
+    },
+    "moroccoworld": {
+      "status": "ok",
+      "fetched": 1,
+      "in_window": 53
+    },
+    "ahram": {
+      "status": "ok",
+      "fetched": 2,
+      "in_window": 100
+    },
+    "adgm": {
+      "status": "ok",
+      "fetched": 0,
+      "in_window": 12
+    },
+    "difc": {
+      "status": "ok",
+      "fetched": 0,
+      "in_window": 0
+    },
+    "dfsa": {
+      "status": "ok",
+      "fetched": 0,
+      "in_window": 9
+    },
+    "admediaoffice": {
+      "status": "ok",
+      "fetched": 0,
+      "in_window": 5
+    },
+    "dubaimediaoffice": {
+      "status": "ok",
+      "fetched": 0,
+      "in_window": 0
+    },
+    "zawya_people": {
+      "status": "ok",
+      "fetched": 0,
+      "in_window": 100
+    },
+    "arabianbusiness_people": {
+      "status": "ok",
+      "fetched": 0,
+      "in_window": 2
+    },
+    "gulfbusiness_people": {
+      "status": "ok",
+      "fetched": 0,
+      "in_window": 3
+    },
+    "q_bankers": {
+      "status": "ok",
+      "fetched": 0,
+      "in_window": 3
+    },
+    "q_royals": {
+      "status": "ok",
+      "fetched": 0,
+      "in_window": 78
+    },
+    "national_culture": {
+      "status": "ok",
+      "fetched": 1,
+      "in_window": 47
+    },
+    "q_culture": {
+      "status": "ok",
+      "fetched": 0,
+      "in_window": 100
+    },
+    "calcalist": {
+      "status": "ok",
+      "fetched": 0,
+      "in_window": 19
+    }
+  },
   "consecutive_empty": {
-    "bloomberg": 4,
+    "bloomberg": 5,
     "reuters": 0,
-    "thenational": 10,
-    "agbi": 7409,
-    "ft": 87,
-    "zawya": 11,
-    "arabnews": 2,
-    "wsj": 28,
-    "nyt": 287,
-    "wam": 4,
-    "arabianbusiness": 26,
+    "thenational": 0,
+    "agbi": 7410,
+    "ft": 88,
+    "zawya": 12,
+    "arabnews": 3,
+    "wsj": 29,
+    "nyt": 288,
+    "wam": 5,
+    "arabianbusiness": 27,
     "forbesme": 0,
-    "meed": 47,
-    "semafor": 5,
-    "argaam": 8,
-    "spa": 3,
-    "khaleejtimes": 1,
-    "gulfnews": 2,
-    "intelligenceonline": 12032,
+    "meed": 48,
+    "semafor": 0,
+    "argaam": 9,
+    "spa": 4,
+    "khaleejtimes": 2,
+    "gulfnews": 0,
+    "intelligenceonline": 12033,
     "peninsula": 0,
-    "q_sovereign_funds": 16,
-    "q_energy_champions": 49,
-    "q_ports_logistics": 4,
-    "q_giga_projects": 27,
-    "q_gulf_tech": 12,
-    "q_hormuz": 1,
-    "tradewinds": 21,
-    "lloydslist": 408,
-    "argus": 7,
-    "energyintel": 2,
-    "upstream": 39,
-    "gcaptain": 475,
-    "marineinsight": 25,
-    "tradearabia": 45,
-    "saudigazette": 1,
-    "q_listings": 2344,
-    "q_small_funds": 98,
-    "gulftimes": 16,
+    "q_sovereign_funds": 17,
+    "q_energy_champions": 50,
+    "q_ports_logistics": 5,
+    "q_giga_projects": 28,
+    "q_gulf_tech": 13,
+    "q_hormuz": 0,
+    "tradewinds": 22,
+    "lloydslist": 409,
+    "argus": 8,
+    "energyintel": 3,
+    "upstream": 40,
+    "gcaptain": 476,
+    "marineinsight": 26,
+    "tradearabia": 46,
+    "saudigazette": 0,
+    "q_listings": 2345,
+    "q_small_funds": 99,
+    "gulftimes": 17,
     "moroccoworld": 0,
-    "ahram": 8,
-    "adgm": 306,
-    "difc": 3043,
-    "dfsa": 796,
-    "admediaoffice": 8246,
-    "dubaimediaoffice": 3123,
-    "zawya_people": 10,
-    "arabianbusiness_people": 31,
-    "gulfbusiness_people": 28,
-    "q_bankers": 8608,
-    "q_royals": 2002,
-    "national_culture": 1,
-    "q_culture": 901,
-    "calcalist": 0
+    "ahram": 0,
+    "adgm": 307,
+    "difc": 3044,
+    "dfsa": 797,
+    "admediaoffice": 8247,
+    "dubaimediaoffice": 3124,
+    "zawya_people": 11,
+    "arabianbusiness_people": 32,
+    "gulfbusiness_people": 29,
+    "q_bankers": 8609,
+    "q_royals": 2003,
+    "national_culture": 0,
+    "q_culture": 902,
+    "calcalist": 1
   },
   "consecutive_parse_fail": {
     "bloomberg": 0,
@@ -134,6 +406,6 @@
     "q_listings",
     "q_royals"
   ],
-  "error": "AttributeError: module 'src.state' has no attribute 'forget_titles'",
-  "error_traceback": ", **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/api.py\", line 71, in request\n    return session.request(method=method, url=url, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/sessions.py\", line 651, in request\n    resp = self.send(prep, **send_kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/sessions.py\", line 784, in send\n    r = adapter.send(request, **kwargs)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/adapters.py\", line 742, in send\n    raise ReadTimeout(e, request=request)\nrequests.exceptions.ReadTimeout: HTTPSConnectionPool(host='hooks.slack.com', port=443): Read timed out. (read timeout=20)\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/circuit-newswire/circuit-newswire/poll.py\", line 305, in run\n    slack.post(text)\n  File \"/home/runner/work/circuit-newswire/circuit-newswire/src/slack_client.py\", line 52, in post\n    raise DeliveryError(f\"{type(e).__name__} posting to Slack: {e}\") from e\nsrc.slack_client.DeliveryError: ReadTimeout posting to Slack: HTTPSConnectionPool(host='hooks.slack.com', port=443): Read timed out. (read timeout=20)\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/circuit-newswire/circuit-newswire/poll.py\", line 453, in main\n    return run(args)\n           ^^^^^^^^^\n  File \"/home/runner/work/circuit-newswire/circuit-newswire/poll.py\", line 310, in run\n    state.forget_titles(live_state, remembered)\n    ^^^^^^^^^^^^^^^^^^^\nAttributeError: module 'src.state' has no attribute 'forget_titles'\n"
+  "error": null,
+  "error_traceback": null
 }
