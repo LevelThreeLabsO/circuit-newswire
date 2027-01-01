@@ -1,33 +1,32 @@
 {
-  "started_at": "2027-01-01T18:31:26+00:00",
-  "finished_at": "2027-01-01T18:32:00+00:00",
-  "duration_seconds": 33.9,
+  "started_at": "2027-01-01T18:46:25+00:00",
+  "finished_at": "2027-01-01T18:46:54+00:00",
+  "duration_seconds": 29.0,
   "dispatch_interval_seconds": 900,
   "items": {
-    "fetched": 25,
-    "fresh": 24,
-    "relevant": 4,
-    "unseen": 1,
-    "unique": 1,
-    "posted": 1
+    "fetched": 9,
+    "fresh": 8,
+    "relevant": 0,
+    "unseen": 0,
+    "unique": 0
   },
-  "posted": 1,
-  "delivered": true,
+  "posted": 0,
+  "delivered": null,
   "last_posted_at": "2027-01-01T18:32:00+00:00",
   "sources": {
     "bloomberg": {
       "status": "ok",
       "fetched": 0,
-      "in_window": 29
+      "in_window": 30
     },
     "reuters": {
       "status": "ok",
       "fetched": 1,
-      "in_window": 99
+      "in_window": 91
     },
     "thenational": {
       "status": "ok",
-      "fetched": 1,
+      "fetched": 0,
       "in_window": 19
     },
     "agbi": {
@@ -52,7 +51,7 @@
     "wsj": {
       "status": "ok",
       "fetched": 0,
-      "in_window": 4
+      "in_window": 2
     },
     "nyt": {
       "status": "ok",
@@ -92,11 +91,12 @@
     "spa": {
       "status": "ok",
       "fetched": 0,
-      "in_window": 13
+      "in_window": 9
     },
     "khaleejtimes": {
-      "status": "error",
-      "detail": "HTTPError: HTTP 429 from https://news.google.com/rss/search?q=site:khaleejtimes.com%20(business%20OR%20economy%20OR%20investment%20OR%20markets%20OR%20energy)%20when:1d&hl=en-US&gl=US&ceid=US:en"
+      "status": "ok",
+      "fetched": 1,
+      "in_window": 61
     },
     "gulfnews": {
       "status": "ok",
@@ -111,7 +111,7 @@
     "peninsula": {
       "status": "ok",
       "fetched": 1,
-      "in_window": 52
+      "in_window": 53
     },
     "q_sovereign_funds": {
       "status": "ok",
@@ -154,13 +154,14 @@
       "in_window": 0
     },
     "argus": {
-      "status": "error",
-      "detail": "HTTPError: HTTP 429 from https://news.google.com/rss/search?q=site:argusmedia.com%20when:1d&hl=en-US&gl=US&ceid=US:en"
+      "status": "ok",
+      "fetched": 0,
+      "in_window": 34
     },
     "energyintel": {
       "status": "ok",
       "fetched": 0,
-      "in_window": 14
+      "in_window": 12
     },
     "upstream": {
       "status": "ok",
@@ -180,7 +181,7 @@
     "tradearabia": {
       "status": "ok",
       "fetched": 0,
-      "in_window": 20
+      "in_window": 17
     },
     "saudigazette": {
       "status": "ok",
@@ -200,7 +201,7 @@
     "gulftimes": {
       "status": "ok",
       "fetched": 0,
-      "in_window": 78
+      "in_window": 87
     },
     "moroccoworld": {
       "status": "ok",
@@ -209,7 +210,7 @@
     },
     "ahram": {
       "status": "ok",
-      "fetched": 3,
+      "fetched": 1,
       "in_window": 100
     },
     "adgm": {
@@ -240,7 +241,7 @@
     "zawya_people": {
       "status": "ok",
       "fetched": 0,
-      "in_window": 11
+      "in_window": 13
     },
     "arabianbusiness_people": {
       "status": "ok",
@@ -264,12 +265,13 @@
     },
     "national_culture": {
       "status": "ok",
-      "fetched": 14,
+      "fetched": 0,
       "in_window": 51
     },
     "q_culture": {
-      "status": "error",
-      "detail": "HTTPError: HTTP 429 from https://news.google.com/rss/search?q=(\"Art%20Dubai\"%20OR%20\"Louvre%20Abu%20Dhabi\"%20OR%20\"Riyadh%20Season\"%20OR%20\"Diriyah%20Biennale\"%20OR%20\"Red%20Sea%20Film%20Festival\"%20OR%20\"Dubai%20Opera\")%20-site:circuit.news%20-\"live%20stream\"%20-livestream%20-streaming%20-\"watch%20"
+      "status": "ok",
+      "fetched": 0,
+      "in_window": 100
     },
     "calcalist": {
       "status": "ok",
@@ -278,59 +280,59 @@
     }
   },
   "consecutive_empty": {
-    "bloomberg": 30,
+    "bloomberg": 31,
     "reuters": 0,
-    "thenational": 0,
-    "agbi": 7797,
-    "ft": 78,
-    "zawya": 39,
-    "arabnews": 3,
-    "wsj": 105,
-    "nyt": 144,
-    "wam": 8,
-    "arabianbusiness": 121,
-    "forbesme": 14,
-    "meed": 256,
-    "semafor": 82,
-    "argaam": 16,
-    "spa": 1,
-    "khaleejtimes": 1,
+    "thenational": 1,
+    "agbi": 7798,
+    "ft": 79,
+    "zawya": 40,
+    "arabnews": 4,
+    "wsj": 106,
+    "nyt": 145,
+    "wam": 9,
+    "arabianbusiness": 122,
+    "forbesme": 15,
+    "meed": 257,
+    "semafor": 83,
+    "argaam": 17,
+    "spa": 2,
+    "khaleejtimes": 0,
     "gulfnews": 0,
-    "intelligenceonline": 12420,
+    "intelligenceonline": 12421,
     "peninsula": 0,
-    "q_sovereign_funds": 2,
-    "q_energy_champions": 16,
-    "q_ports_logistics": 11,
+    "q_sovereign_funds": 3,
+    "q_energy_champions": 17,
+    "q_ports_logistics": 12,
     "q_giga_projects": 0,
-    "q_gulf_tech": 10,
-    "q_hormuz": 14,
-    "tradewinds": 53,
-    "lloydslist": 140,
-    "argus": 75,
-    "energyintel": 78,
-    "upstream": 131,
-    "gcaptain": 121,
-    "marineinsight": 108,
-    "tradearabia": 51,
-    "saudigazette": 17,
-    "q_listings": 2732,
-    "q_small_funds": 287,
-    "gulftimes": 8,
+    "q_gulf_tech": 11,
+    "q_hormuz": 15,
+    "tradewinds": 54,
+    "lloydslist": 141,
+    "argus": 76,
+    "energyintel": 79,
+    "upstream": 132,
+    "gcaptain": 122,
+    "marineinsight": 109,
+    "tradearabia": 52,
+    "saudigazette": 18,
+    "q_listings": 2733,
+    "q_small_funds": 288,
+    "gulftimes": 9,
     "moroccoworld": 0,
     "ahram": 0,
     "adgm": 0,
-    "difc": 3431,
-    "dfsa": 1184,
-    "admediaoffice": 8634,
-    "dubaimediaoffice": 3511,
-    "zawya_people": 27,
-    "arabianbusiness_people": 121,
-    "gulfbusiness_people": 143,
-    "q_bankers": 8996,
-    "q_royals": 2390,
-    "national_culture": 0,
-    "q_culture": 1289,
-    "calcalist": 17
+    "difc": 3432,
+    "dfsa": 1185,
+    "admediaoffice": 8635,
+    "dubaimediaoffice": 3512,
+    "zawya_people": 28,
+    "arabianbusiness_people": 122,
+    "gulfbusiness_people": 144,
+    "q_bankers": 8997,
+    "q_royals": 2391,
+    "national_culture": 1,
+    "q_culture": 1290,
+    "calcalist": 18
   },
   "consecutive_parse_fail": {
     "bloomberg": 0,
